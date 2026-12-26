@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pkg.tar.*
+*.tar.gz
+build/
+dist/
+src/
+pkg/
